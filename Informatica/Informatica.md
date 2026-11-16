@@ -152,3 +152,37 @@ int main() {
 	return 0;
 }
 ```
+
+
+### Ricerche array
+
+**Ricerca binaria o dicotomica**
+Vale solo per gli array ordinati, consiste nel cercare l'elemento solo nella meta' utile.
+```c
+#include <stdio.h>
+int main() {
+	int sorted_array[DIM];
+	
+	// Array test =>  0 5 9 10 11 15 17 19 24 | Numero da cercare => 15
+	int is_found = 0, n, dest;
+	n = DIM/2;
+	dest = 15;
+	for (int i = 2; i < DIM; i *= 2) {
+		if (sorted_array[n] == dest) {
+			is_found = 1;
+			break
+		} 
+		
+		if (dest < sorted_array[n]) {
+			n = DIM - floor(DIM/i);
+		} else {
+			n = DIM;
+		}
+	}
+	
+	// NO
+	
+	
+	return 0;
+}
+```
