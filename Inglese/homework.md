@@ -137,3 +137,7 @@ Another topic that is very discussed is that top athletes make more then doctors
 
 Concluding, I think that most of the population in a country which hosts big events like the Olympic Games would only perish from them.
 
+_09/12/2026_
+**p. 53 es.7**
+We went on a trip to Sadinia to check out the region. It's such a peaceful place, the weather's boiling in summer tho.
+The cousine was pretty good, they have a special slim bread that they eat with everything. 

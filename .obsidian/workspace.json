@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Informatica/Informatica.md",
+                "file": "Inglese/homework.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Informatica"
+              "title": "homework"
             }
           }
         ]
@@ -199,9 +199,9 @@
   },
   "active": "0e4c4231dc2b5581",
   "lastOpenFiles": [
+    "Informatica/Informatica.md",
     "Inglese/exercises.md",
     "Inglese/homework.md",
-    "Informatica/Informatica.md",
     "SeR/Sistemi e Reti.md",
     "SeR/Lezione SeR2 3TELB.pdf",
     "SeR/Lezione SeR1 3TELB.pdf",
