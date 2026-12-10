@@ -141,3 +141,20 @@ _09/12/2026_
 **p. 53 es.7**
 We went on a trip to Sadinia to check out the region. It's such a peaceful place, the weather's boiling in summer tho.
 The cousine was pretty good, they have a special slim bread that they eat with everything. 
+
+_11/11/2026_
+**p. 211 es. 8**
+2. No, I haven't washed the frying pan yet.
+3. Yes, I've done that already.
+4. Yes, I just closed it.
+5. Yes, I has been cooking for 30 minutes.
+6. Yes, It's been there since 3 o'clock.
+
+**es. 9**
+1. Is Henry flying
+2. 're going to get
+3. has stopped
+4. 'll have
+5. starts
+6. Will you be finished with
+7. 'll drive
